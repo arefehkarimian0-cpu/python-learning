@@ -48,7 +48,7 @@ last_name = input("enter your last_name:")
 
 with open("text1.text" , "w") as file2:
     file2.write("name :" + name + "\n")
-    file2.write("last_name :" + last_name)
+    file2.write("last_name :  " + last_name)
 
 
 
