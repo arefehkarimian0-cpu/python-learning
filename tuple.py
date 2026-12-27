@@ -1,19 +1,32 @@
 # -*- coding: utf-8 -*-
 """
-Created on Sat Nov 28 13:09:14 2026
+Created on Thu Nov 26 17:02:54 2026
 
-@author: BabakMehr
+@author: PC123
 """
-my_tuple =(1 ,2 ,3 ,4)
+
+my_tuple = (1 , 2 ,4 , 6)
 
 print(my_tuple)
 
-a = list(my_tuple)
+print(type(my_tuple))
 
-print(a)
-
-a.append(5)
+print(len(my_tuple))
+nd("shiraz")
 
 b = tuple(a)
 
 print(b)
+
+person = ("arefeh" , "19" ,"kerman")
+
+name , age , city = person
+
+print("average:" ,average)
+p
+
+
+
+
+
+
